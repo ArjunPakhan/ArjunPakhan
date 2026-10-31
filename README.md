@@ -1,4 +1,6 @@
-<img src="assets/yinyang-header-dark.svg" alt="Monochrome yin-yang reticle over a point-cloud particle field" width="100%">
+<img src="assets/gather-live-capture.gif" alt="Point cloud recording of the live canvas at gather.be-dao.com" width="100%">
+
+<sub>Recording of the live canvas at gather.be-dao.com — Gather · 聚 by DAO</sub>
 
 # Arjun Pakhan
 
