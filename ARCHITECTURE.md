@@ -21,10 +21,12 @@ Do not regenerate, wire, or extend them; the canonical path is `neural/node-grid
 ├── README.md                          # points at output/neural-grid-{dark,light}.svg + assets/yinyang-header-dark.svg
 ├── adapters/github_contributions.py   # data pull (reused; not visual-direction-dependent)
 ├── assets/yinyang-header-dark.svg     # static README header (hand-authored; tracked on `main`)
+├── assets/taiji-pointcloud.{gif,webp,mp4}  # animated point-cloud taiji (same mark, Gather-style depth cloud)
 ├── data/merged-prs.json               # hand-curated, verified-merged PRs only
 ├── design/tokens.md
 ├── generate.py                        # unified pipeline (sample/github → dark/light)
 ├── generate-header.py                 # rebuilds assets/yinyang-header-dark.svg (not wired into the Action)
+├── generate-pointcloud.py             # rebuilds the animated point-cloud assets (not wired into the Action)
 ├── generators/merged_prs.py           # merged-PR strip (reused)
 ├── neural/
 │   ├── node-grid/                     # ★ CANONICAL — SMIL node grid
@@ -74,6 +76,7 @@ DATA_SOURCE=github GITHUB_USERNAME=ArjunPakhan python generate.py --real
 python -m generators.merged_prs
 python generate-header.py                                       # rebuild the static README header asset
 python generate-header.py --variant cloud                        # optional point-cloud take on the same mark
+python generate-pointcloud.py                                    # rebuild the GIF/WebP/MP4 point-cloud loop
 # validate
 python -c "import json, xml.etree.ElementTree as ET; json.load(open('output/contributions.json')); [ET.parse(f'output/neural-grid-{t}.svg') for t in ('dark','light')]"
 ```
