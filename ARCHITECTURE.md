@@ -73,6 +73,7 @@ python generate.py                                              # sample render
 DATA_SOURCE=github GITHUB_USERNAME=ArjunPakhan python generate.py --real
 python -m generators.merged_prs
 python generate-header.py                                       # rebuild the static README header asset
+python generate-header.py --variant cloud                        # optional point-cloud take on the same mark
 # validate
 python -c "import json, xml.etree.ElementTree as ET; json.load(open('output/contributions.json')); [ET.parse(f'output/neural-grid-{t}.svg') for t in ('dark','light')]"
 ```
@@ -92,9 +93,10 @@ No secrets hard-coded, no private repo leaks, never log token.
 - Live GitHub (2026-10-02): `output` branch pushed. `raw.githubusercontent.com/.../output/neural-grid-*.svg`
   serves the full SMIL (486 `<animate>` per theme, `image/svg+xml`, CSP permits SMIL). See RISKS.md risk-1 —
   resolved. Final pixel-level animation check remains a visual confirmation on github.com/ArjunPakhan.
-- Header (2026-10-31): `assets/yinyang-header-dark.svg` committed to `main`; GitHub serves it as
-  `image/svg+xml` and the profile page loads it at 1280×340 above the neural grid. `python generate-header.py`
-  reproduces it byte-for-byte.
+- Header (2026-10-31): `assets/yinyang-header-dark.svg` — Gather-style HUD (38px frame, 15px/0.6em name,
+  9px/0.3em status, 10px/0.32em bottom clusters) around a crisp taiji. Chosen over the generator's optional
+  `--variant cloud` point-cloud take. GitHub serves it as `image/svg+xml` and the profile page loads it at
+  1280×340 above the neural grid; `python generate-header.py` reproduces it byte-for-byte.
 
 ## Portfolio Reuse
 Future site imports `output/contributions.json` + `output/neural-grid-*.svg` + `design/tokens.md` as a
