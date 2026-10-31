@@ -12,4 +12,6 @@ output/
 .neural-*
 *.svg
 !README.md
+# Hand-authored README assets are tracked; generated SVGs still live on the output branch.
+!assets/*.svg
 

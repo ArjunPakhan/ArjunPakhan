@@ -1,3 +1,5 @@
+<img src="assets/yinyang-header-dark.svg" alt="Monochrome yin-yang reticle over a point-cloud particle field" width="100%">
+
 # Arjun Pakhan
 
 <picture>
