@@ -18,11 +18,13 @@ Do not regenerate, wire, or extend them; the canonical path is `neural/node-grid
 ## Repository Tree
 ```
 /
-├── README.md                          # points at output/neural-grid-{dark,light}.svg
+├── README.md                          # points at output/neural-grid-{dark,light}.svg + assets/yinyang-header-dark.svg
 ├── adapters/github_contributions.py   # data pull (reused; not visual-direction-dependent)
+├── assets/yinyang-header-dark.svg     # static README header (hand-authored; tracked on `main`)
 ├── data/merged-prs.json               # hand-curated, verified-merged PRs only
 ├── design/tokens.md
 ├── generate.py                        # unified pipeline (sample/github → dark/light)
+├── generate-header.py                 # rebuilds assets/yinyang-header-dark.svg (not wired into the Action)
 ├── generators/merged_prs.py           # merged-PR strip (reused)
 ├── neural/
 │   ├── node-grid/                     # ★ CANONICAL — SMIL node grid
@@ -70,6 +72,7 @@ neuroplasticity beat; inactive days stay dormant and never fire.
 python generate.py                                              # sample render
 DATA_SOURCE=github GITHUB_USERNAME=ArjunPakhan python generate.py --real
 python -m generators.merged_prs
+python generate-header.py                                       # rebuild the static README header asset
 # validate
 python -c "import json, xml.etree.ElementTree as ET; json.load(open('output/contributions.json')); [ET.parse(f'output/neural-grid-{t}.svg') for t in ('dark','light')]"
 ```
@@ -89,6 +92,9 @@ No secrets hard-coded, no private repo leaks, never log token.
 - Live GitHub (2026-10-02): `output` branch pushed. `raw.githubusercontent.com/.../output/neural-grid-*.svg`
   serves the full SMIL (486 `<animate>` per theme, `image/svg+xml`, CSP permits SMIL). See RISKS.md risk-1 —
   resolved. Final pixel-level animation check remains a visual confirmation on github.com/ArjunPakhan.
+- Header (2026-10-31): `assets/yinyang-header-dark.svg` committed to `main`; GitHub serves it as
+  `image/svg+xml` and the profile page loads it at 1280×340 above the neural grid. `python generate-header.py`
+  reproduces it byte-for-byte.
 
 ## Portfolio Reuse
 Future site imports `output/contributions.json` + `output/neural-grid-*.svg` + `design/tokens.md` as a
