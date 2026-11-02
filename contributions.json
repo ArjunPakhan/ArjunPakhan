@@ -2397,14 +2397,14 @@
         {
           "date": "2026-11-01",
           "weekday": 0,
-          "count": 0,
-          "level": 0
+          "count": 1,
+          "level": 1
         },
         {
           "date": "2026-11-02",
           "weekday": 1,
-          "count": 0,
-          "level": 0
+          "count": 1,
+          "level": 1
         },
         {
           "date": "2026-11-03",
