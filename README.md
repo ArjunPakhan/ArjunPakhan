@@ -2,7 +2,11 @@
 
 <img src="assets/invincible-punch.gif" width="100%" alt="Invincible flying punch">
 
-# Arjun Pakhan
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/name-starjedi-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/name-starjedi-light.png">
+  <img src="assets/name-starjedi-dark.png" width="640" alt="Arjun Pakhan">
+</picture>
 
 **AI security · governance · systems thinking** — building at the intersection of research and practice.
 
