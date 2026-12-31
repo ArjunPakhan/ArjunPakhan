@@ -94,3 +94,7 @@ One chronological sweep moves left to right; the whole network resolves and brea
 *Static SMIL-animated SVG via `generate.py` (no JS/WebGL), regenerated daily by Actions to the `output` branch.*
 
 </details>
+
+<p align="center">
+  <img src="assets/opm-ok.gif" width="300" height="168" alt="Saitama from One Punch Man giving an OK">
+</p>
