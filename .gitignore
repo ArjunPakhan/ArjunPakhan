@@ -16,4 +16,5 @@ output/
 !assets/*.svg
 !assets/pixel/merges/*.png
 !assets/pixel/runners/frames/*.png
+!assets/name-starjedi-*.png
 
