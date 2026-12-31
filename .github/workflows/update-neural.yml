@@ -43,12 +43,15 @@ jobs:
              output/merged-prs-dark.svg output/merged-prs-light.svg \
              output/contributions.json /tmp/output/
 
+          # restore tracked changes from the live-mode refresh (data/merged-prs.json)
+          git checkout -- .
+
           # remove untracked build artifacts so the branch switch can't collide
           git clean -fdx 2>/dev/null || true
 
           git fetch origin output || true
           if git rev-parse --verify origin/output >/dev/null 2>&1; then
-            git checkout -B output origin/output
+            git checkout -f -B output origin/output
           else
             git checkout --orphan output
             git rm -rf . 2>/dev/null || true
