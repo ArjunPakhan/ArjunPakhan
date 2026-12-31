@@ -67,9 +67,9 @@ Distributed intrusion detection: Java server/client nodes, a Flask ML API, real-
 </details>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArjunPakhan/ArjunPakhan/output/merged-prs-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArjunPakhan/ArjunPakhan/output/merged-prs-light.svg">
-  <img alt="Merged PRs — verified" src="https://raw.githubusercontent.com/ArjunPakhan/ArjunPakhan/output/merged-prs-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArjunPakhan/ArjunPakhan/output/pixel-merges-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArjunPakhan/ArjunPakhan/output/pixel-merges-light.svg">
+  <img alt="Merged quests — pixel art of verified upstream PRs" src="https://raw.githubusercontent.com/ArjunPakhan/ArjunPakhan/output/pixel-merges-dark.svg">
 </picture>
 
 ## Currently
@@ -79,12 +79,6 @@ Distributed intrusion detection: Java server/client nodes, a Flask ML API, real-
 **OSS contribution pipeline** — upstream fixes where they matter: evaluation correctness, MCP behavior, and data-privacy fixes.
 
 **Working across** — Python · PyTorch · temporal and graph ML · evaluation · LLM tooling · policy-as-code · systems
-
-## Other builds
-
-<img src="assets/gather-live-capture.gif" alt="Point cloud recording of the live canvas at gather.be-dao.com" width="100%">
-
-<sub>Recording of the live canvas at gather.be-dao.com — Gather · 聚 by DAO</sub>
 
 <details>
 <summary>About the graph</summary>

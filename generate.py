@@ -69,6 +69,10 @@ def main():
     from generators.merged_prs import generate as gen_prs
     gen_prs(out_dir=args.out, data_path="data/merged-prs.json")
 
+    # 3b. animated pixel-art merged quests (same verified data)
+    from generators.pixel_merges import generate as gen_pixel_prs
+    gen_pixel_prs(out_dir=args.out, data_path="data/merged-prs.json")
+
     # 4. latest contributions snapshot for reuse elsewhere
     with open(os.path.join(args.out, "contributions.json"), "w") as f:
         json.dump(data, f, indent=2)
