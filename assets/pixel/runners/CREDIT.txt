@@ -1,0 +1,17 @@
+Pixel character sprites for the Pixel Runners strip.
+
+Source: Reddit r/OnePunchMan, post xt2z4s
+  "I have made 10 one punch man characters in pixel art"
+  by u/TraditionalFlow8268
+  https://www.reddit.com/r/OnePunchMan/comments/xt2z4s/i_have_made_10_one_punch_man_characters_in_pixel/
+
+Selected sprites:
+  deepspeed         <- 01 (Saitama)
+  litellm           <- 02 (Genos)
+  presidio          <- 08 (Atomic Samurai)
+  great_expectations<- 04 (Fubuki)
+  aegis             <- 03 (Mumen Rider)
+
+Frames are derived locally from the 64x64 transparent sprites: bottom rows
+shifted +/-1 px for stride and a 1 px upward bob on passing frames, then
+upscaled 2x with nearest-neighbour. Credit the original artist when sharing.

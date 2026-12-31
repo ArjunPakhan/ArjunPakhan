@@ -73,6 +73,10 @@ def main():
     from generators.pixel_merges import generate as gen_pixel_prs
     gen_pixel_prs(out_dir=args.out, data_path="data/merged-prs.json")
 
+    # 3c. animated pixel runners mapped to merged-PR repos
+    from generators.pixel_runners import generate as gen_pixel_runners
+    gen_pixel_runners(out_dir=args.out, data_path="data/merged-prs.json")
+
     # 4. latest contributions snapshot for reuse elsewhere
     with open(os.path.join(args.out, "contributions.json"), "w") as f:
         json.dump(data, f, indent=2)

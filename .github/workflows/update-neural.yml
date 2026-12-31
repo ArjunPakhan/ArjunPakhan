@@ -42,6 +42,7 @@ jobs:
           cp output/neural-grid-dark.svg output/neural-grid-light.svg \
              output/merged-prs-dark.svg output/merged-prs-light.svg \
              output/pixel-merges-dark.svg output/pixel-merges-light.svg \
+             output/pixel-runners-dark.svg output/pixel-runners-light.svg \
              output/contributions.json /tmp/output/
 
           # restore tracked changes from the live-mode refresh (data/merged-prs.json)
@@ -63,6 +64,7 @@ jobs:
           cp /tmp/output/* .
           git add neural-grid-dark.svg neural-grid-light.svg \
                   merged-prs-dark.svg merged-prs-light.svg \
-                  pixel-merges-dark.svg pixel-merges-light.svg contributions.json
+                  pixel-merges-dark.svg pixel-merges-light.svg \
+                  pixel-runners-dark.svg pixel-runners-light.svg contributions.json
           git commit -m "neural: $(date -u +%Y-%m-%d)" || echo "no change to commit"
           git push origin output

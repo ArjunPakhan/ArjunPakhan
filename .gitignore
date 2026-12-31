@@ -15,4 +15,5 @@ output/
 # Hand-authored README assets are tracked; generated SVGs still live on the output branch.
 !assets/*.svg
 !assets/pixel/merges/*.png
+!assets/pixel/runners/frames/*.png
 
