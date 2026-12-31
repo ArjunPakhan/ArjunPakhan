@@ -1,12 +1,14 @@
+<div align="center">
+
+<img src="assets/invincible-punch.gif" width="100%" alt="Invincible flying punch">
+
 # Arjun Pakhan
 
 **AI security · governance · systems thinking** — building at the intersection of research and practice.
 
 [LinkedIn](https://www.linkedin.com/in/arjunpakhan) · [Repositories](https://github.com/ArjunPakhan?tab=repositories)
 
-<p align="center">
-  <img src="assets/invincible-punch.gif" width="500" height="281" alt="Invincible flying punch">
-</p>
+</div>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArjunPakhan/ArjunPakhan/output/neural-grid-dark.svg">
@@ -88,11 +90,15 @@ Distributed intrusion detection: Java server/client nodes, a Flask ML API, real-
 
 ## Currently
 
+<img align="right" width="320" src="assets/opm-ok.gif" alt="Saitama — OK">
+
 **Project Aegis / TRiSM_OS** — policy-as-code governance for AI systems: context-aware guardrails, post-deployment monitoring, and controls that turn research into shipped behaviour.
 
 **Upstream OSS** — merged fixes across DeepSpeed, LiteLLM, Presidio, and Great Expectations in evaluation, MCP, and data privacy.
 
 **Stack** — Python · PyTorch · temporal and graph ML · evaluation · LLM tooling · policy-as-code · systems
+
+<br clear="right">
 
 <details>
 <summary>About the graph</summary>
@@ -106,7 +112,7 @@ The contribution graph is a neural metaphor for a year of work: dormant days sta
 ## Thanks for stopping by
 
 <p align="center">
-  <img src="assets/saitama-thanks.gif" width="220" height="124" alt="Saitama from One Punch Man — Say my name!">
+  <img src="assets/saitama-thanks.gif" width="600" height="338" alt="Saitama from One Punch Man — Say my name!">
 </p>
 
 <p align="center">
