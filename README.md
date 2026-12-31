@@ -76,6 +76,16 @@ Distributed intrusion detection: Java server/client nodes, a Flask ML API, real-
   <img alt="Merged quests — pixel art of verified upstream PRs" src="https://raw.githubusercontent.com/ArjunPakhan/ArjunPakhan/output/pixel-merges-dark.svg">
 </picture>
 
+## Pixel runners
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArjunPakhan/ArjunPakhan/output/pixel-runners-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArjunPakhan/ArjunPakhan/output/pixel-runners-light.svg">
+  <img alt="Pixel runners: Saitama for DeepSpeed, Genos for LiteLLM, Atomic Samurai for Presidio, Fubuki for Great Expectations, Mumen Rider for Aegis" src="https://raw.githubusercontent.com/ArjunPakhan/ArjunPakhan/output/pixel-runners-dark.svg">
+</picture>
+
+<p align="center"><sub>Pixel sprites: <a href="https://www.reddit.com/r/OnePunchMan/comments/xt2z4s/i_have_made_10_one_punch_man_characters_in_pixel/">u/TraditionalFlow8268</a> · run frames derived locally</sub></p>
+
 ## Currently
 
 **Project Aegis / TRiSM_OS** — policy-as-code governance for AI systems: context-aware guardrails, post-deployment monitoring, and controls that turn research into shipped behaviour.
