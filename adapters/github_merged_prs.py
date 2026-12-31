@@ -29,7 +29,7 @@ query($q: String!, $first: Int!) {
 def fetch_merged_prs(username, token, first=100):
     payload = {
         "query": QUERY,
-        "variables": {"q": f"author:{username} is:pr is:merged", "first": first},
+        "variables": {"q": f"author:{username} is:pr is:merged -user:{username}", "first": first},
     }
     req = urllib.request.Request(
         GRAPHQL_URL,
