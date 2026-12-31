@@ -43,10 +43,13 @@ def load_prs(path="data/merged-prs.json"):
     return prs
 
 def render_svg(prs, palette, label="dark"):
-    # horizontal synapse strip: each PR = node + label
+    # synapse grid: each PR = node + label, wrapped to 2 columns so the strip
+    # stays readable as PRs accumulate
     pad = 16
-    gap = 18
+    gap = 16
     card_h = 44
+    cols = 2 if len(prs) > 1 else 1
+    card_w = 410 if cols == 2 else 340
     # estimate width: title truncated
     def esc(s): return s.replace("&","&amp;").replace("<","&lt;").replace(">","&gt;").replace('"',"&quot;")
     n = len(prs)
@@ -55,19 +58,23 @@ def render_svg(prs, palette, label="dark"):
         h = 62
         inner = f'<text x="{w/2}" y="{h/2}" text-anchor="middle" fill="{palette["muted"]}" font-family="Inter,ui-sans-serif,system-ui" font-size="12">No merged PRs yet — curation required</text>'
     else:
-        # width per card ~ 320, plus gaps + pads
-        card_w = 340
-        w = pad*2 + n*card_w + (n-1)*gap
-        w = max(w, 520)
-        h = 86
+        rows = (n + cols - 1) // cols
+        w = pad*2 + cols*card_w + (cols-1)*gap
+        top_pad = 14
+        row_gap = 12
+        h = top_pad + rows*card_h + (rows-1)*row_gap + 26
         inner = ""
-        # connection line behind
-        if n > 1:
-            y_mid = h/2 + 2
-            inner += f'<line x1="{pad+card_w/2:.0f}" y1="{y_mid}" x2="{w-pad-card_w/2:.0f}" y2="{y_mid}" stroke="{palette["border"]}" stroke-width="2" stroke-dasharray="6 6" opacity="0.7"/>'
+        for row in range(rows):
+            row_items = n - row*cols
+            y = top_pad + row*(card_h + row_gap)
+            # connection line behind each row
+            if min(row_items, cols) > 1:
+                y_mid = y + card_h/2
+                inner += f'<line x1="{pad+card_w/2:.0f}" y1="{y_mid}" x2="{w-pad-card_w/2:.0f}" y2="{y_mid}" stroke="{palette["border"]}" stroke-width="2" stroke-dasharray="6 6" opacity="0.7"/>'
         for i, pr in enumerate(prs):
-            x = pad + i*(card_w+gap)
-            y = 14
+            row, col = divmod(i, cols)
+            x = pad + col*(card_w+gap)
+            y = top_pad + row*(card_h+row_gap)
             repo = esc(f"{pr.get('owner','')}/{pr['repo']}#{pr['pr_number']}") if pr.get('owner') else esc(f"{pr['repo']}#{pr['pr_number']}")
             title = esc(pr["title"][:48] + ("…" if len(pr["title"])>48 else ""))
             date = esc(pr["merged_date"])
