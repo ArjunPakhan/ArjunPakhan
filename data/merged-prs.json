@@ -1,18 +1,50 @@
 [
   {
     "repo": "presidio",
-    "owner": "microsoft",
+    "owner": "data-privacy-stack",
     "pr_number": 2084,
-    "title": "Fix PII anonymization bypass on nested JSON",
-    "url": "https://github.com/microsoft/presidio/pull/2084",
-    "merged_date": "2024-02-12"
+    "title": "fix(image-redactor): fix duplicate entity sorting discard in DICOM verification engine",
+    "url": "https://github.com/data-privacy-stack/presidio/pull/2084",
+    "merged_date": "2026-06-21"
   },
   {
-    "repo": "LiteLLM",
+    "repo": "litellm",
+    "owner": "BerriAI",
+    "pr_number": 31453,
+    "title": "feat: Async Rust OCR Bridge and MCP OAuth UI Restore",
+    "url": "https://github.com/BerriAI/litellm/pull/31453",
+    "merged_date": "2026-08-17"
+  },
+  {
+    "repo": "litellm",
     "owner": "BerriAI",
     "pr_number": 34087,
-    "title": "Add guardrail validation for TRiSM context",
+    "title": "fix(batches): support AWS Bedrock batch cancellation via `StopModelInvocationJob`",
     "url": "https://github.com/BerriAI/litellm/pull/34087",
-    "merged_date": "2024-03-18"
+    "merged_date": "2026-08-17"
+  },
+  {
+    "repo": "great_expectations",
+    "owner": "fivetran",
+    "pr_number": 12109,
+    "title": "[CONTRIB] add explanatory message to NotImplementedError for unsupported regex dialects",
+    "url": "https://github.com/fivetran/great_expectations/pull/12109",
+    "merged_date": "2026-08-28"
+  },
+  {
+    "repo": "DeepSpeed",
+    "owner": "deepspeedai",
+    "pr_number": 8905,
+    "title": "[Feature] Extend affine live-state transfer to CPU-offloaded optimizer storage",
+    "url": "https://github.com/deepspeedai/DeepSpeed/pull/8905",
+    "merged_date": "2026-12-20"
+  },
+  {
+    "repo": "litellm",
+    "owner": "BerriAI",
+    "pr_number": 37438,
+    "title": "fix(proxy/mcp): let clients run their own tools in the /v1/messages MCP auto-execute loop",
+    "url": "https://github.com/BerriAI/litellm/pull/37438",
+    "merged_date": "2026-12-30"
   }
 ]
