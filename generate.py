@@ -54,6 +54,18 @@ def main():
         print(f"wrote {path} ({len(m['nodes'])} nodes, {len(m['clusters'])} clusters, {len(svg)//1024} KB)")
 
     # 3. merged-PR strip (reused, verified-merged only)
+    #    refresh the curation from GitHub when we're already in live mode
+    if source == "github":
+        token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+        username = args.username or os.environ.get("GITHUB_USERNAME")
+        if token and username:
+            try:
+                from adapters.github_merged_prs import fetch_merged_prs, write_prs
+                prs = fetch_merged_prs(username, token)
+                write_prs("data/merged-prs.json", prs)
+                print(f"refreshed data/merged-prs.json ({len(prs)} merged PRs)")
+            except Exception as e:
+                print(f"warn: merged-PR refresh failed ({e}); using existing data/merged-prs.json")
     from generators.merged_prs import generate as gen_prs
     gen_prs(out_dir=args.out, data_path="data/merged-prs.json")
 

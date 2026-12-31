@@ -19,7 +19,7 @@
     "repo": "litellm",
     "owner": "BerriAI",
     "pr_number": 34087,
-    "title": "fix(batches): support AWS Bedrock batch cancellation via StopModelInvocationJob",
+    "title": "fix(batches): support AWS Bedrock batch cancellation via `StopModelInvocationJob`",
     "url": "https://github.com/BerriAI/litellm/pull/34087",
     "merged_date": "2026-08-17"
   },
