@@ -137,7 +137,7 @@ def render_svg(prs, palette, label="dark"):
   </pattern>
   <style>
     .q {{ animation: qin .55s steps(4, end) both; }}
-    @keyframes qin {{ from {{ opacity: 0; transform: translateX(-12px); }} to {{ opacity: 1; transform: translateX(0); }} }}
+    @keyframes qin {{ from {{ opacity: .35; transform: translateX(-8px); }} to {{ opacity: 1; transform: translateX(0); }} }}
     .bob {{ animation: bob 1.8s ease-in-out infinite alternate; }}
     @keyframes bob {{ from {{ transform: translateY(0); }} to {{ transform: translateY(-3px); }} }}
     .spark {{ animation: twinkle 3.2s steps(2, end) infinite; }}
