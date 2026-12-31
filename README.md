@@ -4,6 +4,10 @@
 
 [LinkedIn](https://www.linkedin.com/in/arjunpakhan) · [Repositories](https://github.com/ArjunPakhan?tab=repositories)
 
+<p align="center">
+  <img src="assets/invincible-punch.gif" width="500" height="281" alt="Invincible flying punch">
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArjunPakhan/ArjunPakhan/output/neural-grid-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArjunPakhan/ArjunPakhan/output/neural-grid-light.svg">
@@ -74,27 +78,27 @@ Distributed intrusion detection: Java server/client nodes, a Flask ML API, real-
 
 ## Currently
 
-**Project Aegis / TRiSM_OS** — an applied governance fabric for AI systems in the wild: policy-as-code, context-aware guardrails, and post-deployment monitoring. The work threads research on behavioral and systems constraints into shippable controls.
+**Project Aegis / TRiSM_OS** — policy-as-code governance for AI systems: context-aware guardrails, post-deployment monitoring, and controls that turn research into shipped behaviour.
 
-**OSS contribution pipeline** — upstream fixes where they matter: evaluation correctness, MCP behavior, and data-privacy fixes.
+**Upstream OSS** — merged fixes across DeepSpeed, LiteLLM, Presidio, and Great Expectations in evaluation, MCP, and data privacy.
 
-**Working across** — Python · PyTorch · temporal and graph ML · evaluation · LLM tooling · policy-as-code · systems
+**Stack** — Python · PyTorch · temporal and graph ML · evaluation · LLM tooling · policy-as-code · systems
 
 <details>
 <summary>About the graph</summary>
 
-The contribution graph above is a **neural metaphor applied to contribution data** — a network of nodes that fire and settle, not a dashboard.
+The contribution graph is a neural metaphor for a year of work: dormant days stay graphite, active days fire cyan-white, then settle into plum by intensity and recency. One left-to-right sweep lets the network resolve and breathe before resetting — a quiet parallel for how systems and people accumulate state.
 
-- **Graphite** — a dormant day (no contribution that day)
-- **Cyan-white** — the firing flash when a day activates
-- **Plum** — the resting/strengthened state: active days settle into a glow brighter than dormant, weighted by contribution intensity and recency
-
-One chronological sweep moves left to right; the whole network resolves and breathes once before resetting. It's a metaphor for how systems (and people) accumulate and hold state over time.
-
-*Static SMIL-animated SVG via `generate.py` (no JS/WebGL), regenerated daily by Actions to the `output` branch.*
+*Static SMIL SVG via `generate.py`, refreshed daily by Actions.*
 
 </details>
 
+## Thanks for stopping by
+
 <p align="center">
-  <img src="assets/opm-ok.gif" width="300" height="168" alt="Saitama from One Punch Man giving an OK">
+  <img src="assets/saitama-thanks.gif" width="220" height="124" alt="Saitama from One Punch Man — Say my name!">
+</p>
+
+<p align="center">
+  <strong>Say hi</strong> on <a href="https://www.linkedin.com/in/arjunpakhan">LinkedIn</a> or email <a href="mailto:arjunpakhan@gmail.com">arjunpakhan@gmail.com</a>.
 </p>
