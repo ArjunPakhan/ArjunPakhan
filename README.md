@@ -10,7 +10,7 @@
 
 **AI security · governance · systems thinking** — building at the intersection of research and practice.
 
-[LinkedIn](https://www.linkedin.com/in/arjunpakhan) · [Repositories](https://github.com/ArjunPakhan?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/arjunpakhan) · [X](https://x.com/arjunnevermiss) · [Repositories](https://github.com/ArjunPakhan?tab=repositories)
 
 </div>
 
@@ -120,5 +120,19 @@ The contribution graph is a neural metaphor for a year of work: dormant days sta
 </p>
 
 <p align="center">
-  <strong>Say hi</strong> on <a href="https://www.linkedin.com/in/arjunpakhan">LinkedIn</a> or email <a href="mailto:arjunpakhan@gmail.com">arjunpakhan@gmail.com</a>.
+  <strong>Say hi</strong> on LinkedIn or X.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/arjunpakhan" title="LinkedIn">
+    <img src="assets/social-linkedin.png" width="44" height="44" alt="LinkedIn">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://x.com/arjunnevermiss" title="X (Twitter)">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/social-x-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="assets/social-x-light.png">
+      <img src="assets/social-x-dark.png" width="44" height="44" alt="X (Twitter)">
+    </picture>
+  </a>
 </p>
