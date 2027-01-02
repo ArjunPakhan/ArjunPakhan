@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="868" height="418" viewBox="0 0 868 418" role="img" aria-label="Merged quests — 6 upstream pull requests in pixel art">
-<title>Merged quests — 6 upstream pull requests in pixel art</title>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="868" height="530" viewBox="0 0 868 530" role="img" aria-label="Merged quests — 7 upstream pull requests in pixel art">
+<title>Merged quests — 7 upstream pull requests in pixel art</title>
 <desc>Pixel-art merged PR cards. Sprites from alanfrigo/pixel-studio (MIT).</desc>
 <defs>
   <pattern id="pxgrid" width="8" height="8" patternUnits="userSpaceOnUse">
@@ -17,8 +17,8 @@
     }
   </style>
 </defs>
-<rect width="868" height="418" fill="#0a0f14"/>
-<rect width="868" height="418" fill="url(#pxgrid)" opacity=".55"/>
+<rect width="868" height="530" fill="#0a0f14"/>
+<rect width="868" height="530" fill="url(#pxgrid)" opacity=".55"/>
 
 <g shape-rendering="crispEdges">
   <rect x="18" y="14" width="3" height="26" fill="#E0A84A"/>
@@ -28,8 +28,8 @@
   <rect x="21" y="26" width="5" height="4" fill="#5FBF8A"/>
 </g>
 <text x="46" y="31" fill="#e8e2d0" font-family="JetBrains Mono, ui-monospace, 'Courier New', monospace" font-size="15" font-weight="700" letter-spacing="2.2">MERGED QUESTS</text>
-<text x="852" y="27" text-anchor="end" fill="#E0A84A" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" letter-spacing="1">6 UPSTREAM PULLS</text>
-<text x="852" y="40" text-anchor="end" fill="#93a6a0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" letter-spacing="1">4 REPOS · VERIFIED</text>
+<text x="852" y="27" text-anchor="end" fill="#E0A84A" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" letter-spacing="1">7 UPSTREAM PULLS</text>
+<text x="852" y="40" text-anchor="end" fill="#93a6a0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" letter-spacing="1">5 REPOS · VERIFIED</text>
 <line x1="16" y1="54" x2="852" y2="54" stroke="#283d3b" stroke-width="2" stroke-dasharray="4 4"/>
 
 <rect class="spark" x="8" y="70" width="2.4" height="2.4" fill="#E0A84A" style="animation-delay:0.00s"/>
@@ -198,6 +198,32 @@
   <text x="840" y="363" text-anchor="end" fill="#93a6a0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9">2026-12-30</text>
 </g>
 </a>
-<text x="434" y="408" text-anchor="middle" fill="#93a6a0" font-family="Inter, ui-sans-serif, sans-serif" font-size="9.5" letter-spacing=".8">MERGED — verified upstream pulls</text>
-<text x="852" y="408" text-anchor="end" fill="#93a6a0" font-family="Inter, ui-sans-serif, sans-serif" font-size="8" opacity=".75">sprites: Pixel Studio (MIT)</text>
+<a href="https://github.com/TanbirRamim/open-source-radar/pull/1144" xlink:href="https://github.com/TanbirRamim/open-source-radar/pull/1144" target="_blank">
+<title>Start newly tracked issues at Tracking instead of Claimed — merged 2027-01-01</title>
+<g class="q" style="animation-delay:0.72s">
+  <g shape-rendering="crispEdges">
+    <rect x="16" y="400" width="410" height="102" fill="#111b22" stroke="#283d3b" stroke-width="3"/>
+    <rect x="21" y="405" width="400" height="92" fill="none" stroke="#3f6e63" stroke-width="1" opacity=".35"/>
+    <rect x="16" y="410" width="3" height="82" fill="#5FBF8A"/>
+    <rect x="17" y="401" width="4" height="4" fill="#5FBF8A"/>
+    <rect x="421" y="401" width="4" height="4" fill="#5FBF8A"/>
+    <rect x="17" y="497" width="4" height="4" fill="#5FBF8A"/>
+    <rect x="421" y="497" width="4" height="4" fill="#5FBF8A"/>
+  </g>
+  <g transform="translate(28,416)">
+    <rect x="6" y="66" width="56" height="4" fill="#060a0d" opacity=".55"/>
+    <g class="bob" style="animation-delay:0.18s; animation-duration:1.65s">
+      <image x="0" y="0" width="64" height="64" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAEg0lEQVR4nO2bXWhcRRTHf3fuJmmDrRRqKFqlBpvaUuMHoZZQVFJU6ov64IOCD6U+W7APYoW+qX1RUXwR4kstggiKBYXUD6RIQUxpa1MxpNWG9qGkimDK0iZ75/pwzmwzu3eT3Xz0brrzh2V2zj1n5tw9/5k7c+YuLH+k+pkXzCI6sixRyNuBBuBF2UQRADadd/ClnQVZ3wKI8nagXsQmSgGmSydEcOlRAI7sKwHw3BdlJjR0T4EBeTuQgcxBvbFDXB27vkaU0n8AiMxGAKYHzwPQtqcxJgQG5O3ADKQANjmt1RiA6OyDAJjeBIDkZ3HZ7FgpZXsPAHbqlGvH3VMlkzLvNTAgbwdwkbcTUvu9CwCz1Veyn6ryXVoKISg8WVbxIm9LH0uldBaAeMWHlXrSz4JcvwWQJwNSgGTqBXEk/gAAE9/prtcaywBYe0b0zQPz7T+CwID8GWCvrALA3DHp5LV80qfEoOjHr3jKM2hSaa9MexWAuN2fCwID8nYAjdA7W+W5/8ZI4uRecFdrqP6zUtpNIjCjIkiOijx+ikz7bt33nr+g64v10k9gQN4OOIzsNinA5r0S0fihbD3nsMsDJD0S2sJYkm2gSCdWiH3XNa+plmdA7hmhSMfolsEhANYceUKvtGXqu9n+sBEuXMvUuoHpEzLm07VFlfgxb3kGNMMcIEE1fVrtlMIeW1Cj9pT7JrcYv/YLAFe2bQdg7UGZawID8naAirW+vaDP9w3WifxdnhLDPKb632r9GbL1v9TaTt1l3j7h6QUG5Nh3CnD1a5ntx74TIjz8UakuY/ujlGagLMq8l07tp0i2XmBADn3W2N+fBKC9Vxb1pZHXs40/kTLaU7N9fw74U3OI3dnZ4sCAHPr0Z317GQBj1omg8yUpi595Rl3q6eV/5RyA1aNi174DgMkDxwFYdUDbTZ6X6/FXromQFc7CzWRAxfNeSrNB60M6Vp+umiL8Ma1Hg2ZgLwDJIcklFp6t2dms9xgYcBP60FzeuFYl93dwyzYA9o8WM42YKzcoQx7TX5UWDKfDjWApGaAnPnJqm6Yd0uHQeiBz7Z4LAgOWoM0UbvyyyTHpYmpchmjHy0vad8MIDFiENipWdn+pVMTndncD0HNoUftcNLQ8A2bLCs/1hoUf+esvAmDMvQC8db/k9t78o6Z9U6DlGTBbVORUdVgqcV9Z7q28HIVcHic9Lr9p1F+V02tKtDwDsuYAXbu/LbWT+wGww7pb6/Nfzp1K3gWg+N4+wIv8skDLMyCicjb/Tc7S3Ht5Zfm4nqtrgNN7Pgfgp13yjs/A0Zr7+KZGyzOgag6ojLxDuk5evbCFbwBoW/kIAO9vdk1MO9VlEXmHlmfAzGjVyqjIU0G29ZhNvQDY7+U9Pavahcfn975+3ggMqENHVoS/au1vKeJdUtrJu+XLmYsAmP6G2s4dgQGzXEsB0pKmcIYPi8F2/3lvf5DS7KyrzaZDYMBcCva0MEH/pkfUW2Vb1z8zmhWBAXXoyDrg6n0AmNvONWLb9Gh5BjSCBf1Lu1nR8gz4H77DL6XAMPR3AAAAAElFTkSuQmCC" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAEg0lEQVR4nO2bXWhcRRTHf3fuJmmDrRRqKFqlBpvaUuMHoZZQVFJU6ov64IOCD6U+W7APYoW+qX1RUXwR4kstggiKBYXUD6RIQUxpa1MxpNWG9qGkimDK0iZ75/pwzmwzu3eT3Xz0brrzh2V2zj1n5tw9/5k7c+YuLH+k+pkXzCI6sixRyNuBBuBF2UQRADadd/ClnQVZ3wKI8nagXsQmSgGmSydEcOlRAI7sKwHw3BdlJjR0T4EBeTuQgcxBvbFDXB27vkaU0n8AiMxGAKYHzwPQtqcxJgQG5O3ADKQANjmt1RiA6OyDAJjeBIDkZ3HZ7FgpZXsPAHbqlGvH3VMlkzLvNTAgbwdwkbcTUvu9CwCz1Veyn6ryXVoKISg8WVbxIm9LH0uldBaAeMWHlXrSz4JcvwWQJwNSgGTqBXEk/gAAE9/prtcaywBYe0b0zQPz7T+CwID8GWCvrALA3DHp5LV80qfEoOjHr3jKM2hSaa9MexWAuN2fCwID8nYAjdA7W+W5/8ZI4uRecFdrqP6zUtpNIjCjIkiOijx+ikz7bt33nr+g64v10k9gQN4OOIzsNinA5r0S0fihbD3nsMsDJD0S2sJYkm2gSCdWiH3XNa+plmdA7hmhSMfolsEhANYceUKvtGXqu9n+sBEuXMvUuoHpEzLm07VFlfgxb3kGNMMcIEE1fVrtlMIeW1Cj9pT7JrcYv/YLAFe2bQdg7UGZawID8naAirW+vaDP9w3WifxdnhLDPKb632r9GbL1v9TaTt1l3j7h6QUG5Nh3CnD1a5ntx74TIjz8UakuY/ujlGagLMq8l07tp0i2XmBADn3W2N+fBKC9Vxb1pZHXs40/kTLaU7N9fw74U3OI3dnZ4sCAHPr0Z317GQBj1omg8yUpi595Rl3q6eV/5RyA1aNi174DgMkDxwFYdUDbTZ6X6/FXromQFc7CzWRAxfNeSrNB60M6Vp+umiL8Ma1Hg2ZgLwDJIcklFp6t2dms9xgYcBP60FzeuFYl93dwyzYA9o8WM42YKzcoQx7TX5UWDKfDjWApGaAnPnJqm6Yd0uHQeiBz7Z4LAgOWoM0UbvyyyTHpYmpchmjHy0vad8MIDFiENipWdn+pVMTndncD0HNoUftcNLQ8A2bLCs/1hoUf+esvAmDMvQC8db/k9t78o6Z9U6DlGTBbVORUdVgqcV9Z7q28HIVcHic9Lr9p1F+V02tKtDwDsuYAXbu/LbWT+wGww7pb6/Nfzp1K3gWg+N4+wIv8skDLMyCicjb/Tc7S3Ht5Zfm4nqtrgNN7Pgfgp13yjs/A0Zr7+KZGyzOgag6ojLxDuk5evbCFbwBoW/kIAO9vdk1MO9VlEXmHlmfAzGjVyqjIU0G29ZhNvQDY7+U9Pavahcfn975+3ggMqENHVoS/au1vKeJdUtrJu+XLmYsAmP6G2s4dgQGzXEsB0pKmcIYPi8F2/3lvf5DS7KyrzaZDYMBcCva0MEH/pkfUW2Vb1z8zmhWBAXXoyDrg6n0AmNvONWLb9Gh5BjSCBf1Lu1nR8gz4H77DL6XAMPR3AAAAAElFTkSuQmCC" style="image-rendering:pixelated"/>
+    </g>
+  </g>
+  <text x="106" y="424" fill="#e8e2d0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="12" font-weight="700">TanbirRamim/open-source-radar#1144</text>
+  <text x="106" y="440" fill="#b9c8c3" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="10.5">Start newly tracked issues at Tracking instead of</text>
+  <text x="106" y="453" fill="#b9c8c3" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="10.5">Claimed</text>
+  <rect x="106" y="464" width="52" height="15" fill="#5FBF8A"/>
+  <text x="111" y="475" fill="#07110c" font-family="JetBrains Mono, ui-monospace, monospace" font-size="8.5" font-weight="700" letter-spacing=".5">MERGED</text>
+  <text x="414" y="475" text-anchor="end" fill="#93a6a0" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9">2027-01-01</text>
+</g>
+</a>
+<text x="434" y="520" text-anchor="middle" fill="#93a6a0" font-family="Inter, ui-sans-serif, sans-serif" font-size="9.5" letter-spacing=".8">MERGED — verified upstream pulls</text>
+<text x="852" y="520" text-anchor="end" fill="#93a6a0" font-family="Inter, ui-sans-serif, sans-serif" font-size="8" opacity=".75">sprites: Pixel Studio (MIT)</text>
 </svg>
